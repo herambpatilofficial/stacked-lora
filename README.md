@@ -1,6 +1,6 @@
 # Stacked LoRA (SLoRA): Isolated Low-Rank Adaptation for Lifelong Knowledge Management
 
-[![arXiv](https://img.shields.io/badge/arXiv-Paper-red)](https://aclanthology.org/2025.ijcnlp-srw.4/)
+[![ACL Anthology](https://img.shields.io/badge/ACL%20Anthology-Paper-red)](https://aclanthology.org/2025.ijcnlp-srw.4/)   [![DOI](https://img.shields.io/badge/DOI-10.18653%2Fv1%2F2025.ijcnlp--srw.4-blue)](https://doi.org/10.18653/v1/2025.ijcnlp-srw.4)
 
 Reference implementation for **"Stacked LoRA: Isolated Low-Rank Adaptation for Lifelong Knowledge Management"**
 (Patil et al., IJCNLP-AACL 2025). All experiments run on [Modal](https://modal.com).
